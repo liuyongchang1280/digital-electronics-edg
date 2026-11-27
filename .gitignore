@@ -1,0 +1,32 @@
+# ---- Quartus 编译产物 ----
+db/
+incremental_db/
+output_files/
+simulation/
+*.qws
+*.sof
+*.pof
+*.rpt
+*.summary
+*.smsg
+*.done
+*.jdi
+*.pin
+*.ddb
+*.cdb
+*.qdf
+*.asm
+*.fit
+*.map
+*.sta
+*.flow
+
+# ---- 备份与临时 ----
+*.bak
+*~
+*.tmp
+
+# ---- 系统 ----
+Thumbs.db
+desktop.ini
+.DS_Store
